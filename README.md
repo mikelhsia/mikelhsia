@@ -34,8 +34,8 @@ Here are some ideas about me:
 
 ### Latest blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Is There Still Edge in Pairs Trading? My Framework Said &quot;Not Here&quot; — Three Times](https://mikelhsia.github.io/2026/06/01/2026-06-01-is-there-still-an-edge-in-pair-trading/)
 - [【How 2】 Escape Interactive Brokers&#39; Connection Trap with the Help of AI](https://mikelhsia.github.io/2026/03/29/2026-03-29-claude-w-ibkr/)
-- [2025-07-01-updated-boilertemplate-ml-project](https://mikelhsia.github.io/2025/07/01/2025-07-01-updated-boilertemplate-ml-project/)
 - [【The Wheel Strategy】 Turn Options Into Monthly Income](https://mikelhsia.github.io/2025/01/16/2025-01-18-wheel-trading-strategy/)
 - [【How 2】Save Your Valuable Memory and Time by Knowing These Math Formulas](https://mikelhsia.github.io/2024/12/16/2024-12-14-save-memory-by-learning-math/)
 - [Beyond Traditional Grid Trading - Introducing A New Type of Grid Trading System](https://mikelhsia.github.io/2024/11/11/2024-11-11-new-type-of-grid-trading-system/)
