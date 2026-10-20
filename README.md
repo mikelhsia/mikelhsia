@@ -34,6 +34,7 @@ Here are some ideas about me:
 
 ### Latest blog posts
 <!-- BLOG-POST-LIST:START -->
+- [My Trading Bot Was Quietly Costing Me 7.8&amp;#37; a Year. It Took Claude to Notice.](https://mikelhsia.github.io/2026/10/17/2026-10-17-haa-part-2-claude-quantconnect/)
 - [Is There Still Edge in Pairs Trading? My Framework Said &quot;Not Here&quot; — Three Times](https://mikelhsia.github.io/2026/06/01/2026-06-01-is-there-still-an-edge-in-pair-trading/)
 - [【How 2】 Escape Interactive Brokers&#39; Connection Trap with the Help of AI](https://mikelhsia.github.io/2026/03/29/2026-03-29-claude-w-ibkr/)
 - [【The Wheel Strategy】 Turn Options Into Monthly Income](https://mikelhsia.github.io/2025/01/16/2025-01-18-wheel-trading-strategy/)
@@ -43,7 +44,6 @@ Here are some ideas about me:
 - [Supercharge Your Trading Strategy - Bull? Bear? Here’s How to Profit](https://mikelhsia.github.io/2024/09/23/2024-09-30-market-indicator/)
 - [【ML algo trading】One Pitfall You Definitely Need to Avoid in Feature Engineering](https://mikelhsia.github.io/2024/06/28/2024-06-28-why-fit-and-transform/)
 - [【How 2】A Productive Way to Manage OAuth 2.0 Tokens](https://mikelhsia.github.io/2024/06/24/2024-06-24-test-oauth-via-postman/)
-- [【How 2】Breaking Free! Use Docker to Create Hands-Off Interactive Broker TWS Managing Experience](https://mikelhsia.github.io/2024/04/23/2024-04-24-spin-up-docker-container-for-your-tws/)
 <!-- BLOG-POST-LIST:END -->
 ... [more blog posts](https://mikelhsia.github.io/)
 
